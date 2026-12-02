@@ -8,7 +8,6 @@
 
 	<feature name="openhab-binding-bluetooth-bthome" description="Bluetooth Binding BTHome" version="${project.version}">
 		<feature>openhab-runtime-base</feature>
-		<feature>openhab-transport-serial</feature>
 		<feature>openhab-binding-bluetooth</feature>
 		<bundle start-level="81">mvn:org.openhab.addons.bundles/no.seime.openhab.binding.bluetooth.bthome/${project.version}</bundle>
 	</feature>
